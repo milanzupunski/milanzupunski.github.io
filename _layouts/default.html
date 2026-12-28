@@ -95,7 +95,7 @@
         </div><!-- /.container -->
         <footer>
             <ul>
-                <li><a href="#" id="mail" data-u="milan.zupunski" data-d="uns.ac.rs">email</a></li>
+                <li><a href="mailto:milan.zupunski[at]uns.ac.rs" id="mail">email</a></li>
                 <li><a href="https://twitter.com/MilanZupunski">twitter</a></li>
                 <li><a href="https://bsky.app/profile/milanzupunski.bsky.social">bluesky</a></li>
                 <li><a href="https://orcid.org/0000-0002-8576-1292">ORCID</a></li>
@@ -104,12 +104,5 @@
                 <li><a href="https://www.linkedin.com/in/milan-zupunski-phd/">LinkedIn</a></li>
             </ul>
         </footer>
-        <script>
-            /* Builds the address only on click, so it never appears whole in the page source */
-            document.getElementById("mail").addEventListener("click", function (e) {
-                e.preventDefault();
-                window.location.href = "mailto:" + this.dataset.u + String.fromCharCode(64) + this.dataset.d;
-            });
-        </script>
     </body>
 </html>
