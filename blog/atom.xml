@@ -11,7 +11,6 @@ layout: feed
 	<id>https://milanzupunski.github.io/blog</id>
 	<author>
 		<name>Milan Zupunski</name>
-		<email>mzupunski@yahoo.com</email>
 	</author>
 
 	{% for post in site.posts %}
